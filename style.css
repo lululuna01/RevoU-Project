@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    /* gradien ungu soft */
+    background: linear-gradient(135deg, #bd9dff, #ae95e7);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .todo-container {
+    background: rgba(50, 25, 80, 0.9); /* ungu gelap transparan */
+    padding: 20px;
+    border-radius: 15px;
+    width: 450px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+    text-align: center;
+  }
+  
+  .todo-container h2 {
+    margin-bottom: 15px;
+    font-size: 24px;
+    color: #f2e9ff;
+  }
+  
+  .input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+  
+  .input-section input {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: #f2e9ff;
+    color: #2e1a47;
+  }
+  
+  #taskInput {
+    flex: 1;
+  }
+  
+  #dateInput {
+    width: 140px;
+  }
+  
+  #addBtn {
+    background: #8d69e6;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 18px;
+    cursor: pointer;
+    color: #fff;
+    transition: 0.3s;
+  }
+  
+  #addBtn:hover {
+    background: #6a4caf;
+  }
+  
+  .actions {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+  }
+  
+  .actions button {
+    background: #8d69e6;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #fff;
+    font-size: 14px;
+    transition: 0.3s;
+  }
+  
+  .actions button:hover {
+    background: #6a4caf;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #2e1a47; /* ungu tua */
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  thead {
+    background: #42225a; /* lebih gelap untuk header */
+  }
+  
+  th, td {
+    padding: 12px;
+    font-size: 14px;
+    text-align: center;
+    color: #f2e9ff;
+  }
+  
+  .empty {
+    padding: 20px;
+    text-align: center;
+    color: #cbb2fe;
+  }
+  
